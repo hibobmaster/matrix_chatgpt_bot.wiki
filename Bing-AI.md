@@ -34,7 +34,7 @@ networks:
 ```
 
 sample `.env`
-```yaml
+```env
 # Please remove the option that is blank
 HOMESERVER="https://matrix.xxxxxx.xxxx" # required
 USER_ID="@lullap:xxxxxxxxxxxxx.xxx" # required
