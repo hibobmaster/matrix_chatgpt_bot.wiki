@@ -10,6 +10,8 @@ Glossary<br>
 | device_id* | your device id, like GMIAZSVFF |
 | access_token | account access_token |
 | room_id | if not set bot will work on the rooms it is in  |
+| import_keys_path | location of the E2E room keys  |
+| import_keys_password |  E2E room keys password |
 | api_key | openai api key |
 | bing_api_endpoint | powered by node-chatgpt-api, see https://github.com/hibobmaster/matrix_chatgpt_bot/wiki/Bing-AI |
 | jailbreakEnabled | bring Sydney back and unlimited Bing chat conversaion |
