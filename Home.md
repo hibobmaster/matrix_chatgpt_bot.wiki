@@ -21,6 +21,8 @@ Glossary<br>
 
 Use either `access_token` or `login_id+password`(recommended) to login
 
+E2E room keys can be exported from element-web
+
 ***
 
 Want to liberate your hands? Try our [matrix-stt-bot](https://github.com/hibobmaster/matrix-stt-bot)
