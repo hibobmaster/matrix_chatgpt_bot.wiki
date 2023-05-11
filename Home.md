@@ -17,7 +17,7 @@ Glossary<br>
 | jailbreakEnabled | bring Sydney back and unlimited Bing chat conversaion |
 | bard_token | see https://github.com/hibobmaster/matrix_chatgpt_bot/wiki/Google-Bard |
 | bing_auth_cookie | bing image creator, `_U` cookie from bing.com |
-| markdown_formatted | format the message that bot will send to room if match some markdown symbols |
+| markdown_formatted | format the message that bot will send to room if matching some markdown symbols |
 
 Use either `access_token` or `login_id+password`(recommended) to login
 
