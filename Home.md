@@ -18,6 +18,7 @@ Glossary<br>
 | bard_token | see https://github.com/hibobmaster/matrix_chatgpt_bot/wiki/Google-Bard |
 | bing_auth_cookie | bing image creator, `_U` cookie from bing.com |
 | markdown_formatted | format the message that bot will send to room if matching some markdown symbols |
+| output_four_images | output four images at one time from BingImageCreator
 
 Use either `access_token` or `login_id+password`(recommended) to login
 
