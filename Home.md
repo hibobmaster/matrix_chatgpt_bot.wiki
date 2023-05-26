@@ -19,6 +19,8 @@ Glossary<br>
 | bing_auth_cookie | bing image creator, `_U` cookie from bing.com |
 | markdown_formatted | format the message that bot will send to room if matching some markdown symbols |
 | output_four_images | output four images at one time from BingImageCreator
+| flowise_api_url | flowise api endpoint |
+| flowise_api_key | flowise api key |
 
 Use either `access_token` or `login_id+password`(recommended) to login
 
