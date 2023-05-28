@@ -21,7 +21,7 @@ services:
       - matrix_network
   api:
   # bing api
-    image: ghcr.io/waylaidwanderer/node-chatgpt-api:latest
+    image: hibobmaster/node-chatgpt-api:latest
     container_name: node-chatgpt-api
     restart: always
     volumes:
