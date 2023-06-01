@@ -25,7 +25,7 @@ services:
     container_name: node-chatgpt-api
     restart: always
     volumes:
-      - ./settings.js:/var/chatgpt-api/settings.js
+      - ./settings.js:/app/settings.js
     networks:
       - matrix_network
 
