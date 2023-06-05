@@ -20,7 +20,7 @@ services:
     networks:
       - matrix_network
   api:
-  # bing api
+  # bing and ChatGPT api
     image: hibobmaster/node-chatgpt-api:latest
     container_name: node-chatgpt-api
     restart: unless-stoppped
