@@ -7,7 +7,7 @@ Glossary<br>
 | homeserver* | your matrix server address |
 | user_id* | your matrix account name like @xxx.matrix.org |
 | password | account password |
-| device_id* | your device id, like GMIAZSVFF |
+| device_id* | your device id(can use a fake one), like GMIAZSVFF |
 | access_token | account access_token |
 | room_id | if not set bot will work on the rooms it is in  |
 | import_keys_path | location of the E2E room keys  |
