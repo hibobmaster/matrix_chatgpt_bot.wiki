@@ -1,5 +1,3 @@
-**Almost unusable due to technical problem.**
-
 Please carefully read the comments in the sample. <br>
 
 sample `compose.yaml`
