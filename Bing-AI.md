@@ -61,7 +61,7 @@ sample `config.json`
 }
 ```
 
-sample `settings.js` , replace `bingAiClient->userToken` with your credentials, you can get `_U` cookie from bing.com after login.
+sample `settings.js` , replace `bingAiClient->cookies` with your credentials, you can get cookie from bing.com after login.
 ```js
 export default {
     // Options for the Keyv cache, see https://www.npmjs.com/package/keyv.
