@@ -3,13 +3,11 @@ sample `.env`
 # Please remove the option that is blank
 HOMESERVER="https://matrix.xxxxxx.xxxx" # required
 USER_ID="@lullap:xxxxxxxxxxxxx.xxx" # required
-PASSWORD="xxxxxxxxxxxxxxx" # Optional
+PASSWORD="xxxxxxxxxxxxxxx" # required
 DEVICE_ID="xxxxxxxxxxxxxx" # required
 ROOM_ID="!FYCmBSkCRUXXXXXXXXX:matrix.XXX.XXX" # Optional, if not set, bot will work on the room it is in
-OPENAI_API_KEY="xxxxxxxxxxxxxxxxx" # Optional, for !chat and !gpt command
-ACCESS_TOKEN="xxxxxxxxxxxxxxxxxxxxx" # Optional, use user_id and password is recommended
-BING_AUTH_COOKIE="xxxxxxxxxxxxxxxxxxx" # _U cookie, Optional, for Bing Image Creator
-OUTPUT_FOUR_IMAGES="true" # Optional
+IMAGE_GENERATION_ENDPOINT="http://localai:8080/v1/images/generations"
+IMAGE_GENERATION_BACKEND="sdwui" # openai or sdwui
 ```
 
 sample `config.json`
@@ -18,11 +16,9 @@ sample `config.json`
   "homeserver": "https://matrix.qqs.tw",
   "user_id": "@lullap:xxxxx.org",
   "password": "xxxxxxxxxxxxxxxxxx",
-  "device_id": "ECYEOKVPLG",
+  "device_id": "MatrixChatGPTBot",
   "room_id": "!FYCmBSkCRUNvZDBaDQ:matrix.qqs.tw",
-  "api_key": "xxxxxxxxxxxxxxxxxxxxxxxx",
-  "access_token": "xxxxxxx",
-  "bing_auth_cookie": "xxxxxxxxxxx",
-  "output_four_images": true
+  "image_generation_endpoint": "http://localai:8080/v1/images/generations",
+  "image_generation_backend": "openai",
 }
 ```
