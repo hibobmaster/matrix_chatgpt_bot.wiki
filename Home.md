@@ -6,8 +6,9 @@ Glossary<br>
 |---|---|
 | homeserver* | your matrix server address |
 | user_id* | your matrix account name like @xxx.matrix.org |
-| password* | account password |
-| device_id | your device id(can use a fake one), like MatrixChatGPTBOT |
+| password | account password |
+| access_token | access_token for specific logged in session, can get it from element web | 
+| device_id | your device id(aka session id)(can use a fake one if login via password) |
 | room_id | if not set bot will work on the rooms it is in  |
 | import_keys_path | location of the E2E room keys  |
 | import_keys_password |  E2E room keys password |
