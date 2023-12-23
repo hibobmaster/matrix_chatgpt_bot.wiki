@@ -2,14 +2,15 @@ Image Generation with [DALL·E](https://platform.openai.com/docs/api-reference/i
 
 sample `.env`
 ```env
-# Please remove the option that is blank
 HOMESERVER="https://matrix.xxxxxx.xxxx" # required
 USER_ID="@lullap:xxxxxxxxxxxxx.xxx" # required
 PASSWORD="xxxxxxxxxxxxxxx" # required
 DEVICE_ID="xxxxxxxxxxxxxx" # required
 ROOM_ID="!FYCmBSkCRUXXXXXXXXX:matrix.XXX.XXX" # Optional, if not set, bot will work on the room it is in
 IMAGE_GENERATION_ENDPOINT="http://127.0.0.1:7860/sdapi/v1/txt2img"
-IMAGE_GENERATION_BACKEND="sdwui" # openai or sdwui
+IMAGE_GENERATION_BACKEND="sdwui" # openai or sdwui or localai
+IMAGE_GENERATION_SIZE="512x512" # 512x512 by default
+IMAGE_FORMAT="webp" # jpeg by default
 ```
 
 sample `config.json`
@@ -21,6 +22,8 @@ sample `config.json`
   "device_id": "MatrixChatGPTBot",
   "room_id": "!FYCmBSkCRUNvZDBaDQ:matrix.qqs.tw",
   "image_generation_endpoint": "http://localai:8080/v1/images/generations",
-  "image_generation_backend": "openai",
+  "image_generation_backend": "localai",
+  "image_generation_size": "512x512",
+  "image_format": "webp"
 }
 ```
