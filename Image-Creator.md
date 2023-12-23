@@ -18,7 +18,6 @@ sample `config.json`
   "user_id": "@lullap:xxxxx.org",
   "password": "xxxxxxxxxxxxxxxxxx",
   "device_id": "MatrixChatGPTBot",
-  "room_id": "!FYCmBSkCRUNvZDBaDQ:matrix.qqs.tw",
   "image_generation_endpoint": "http://localai:8080/v1/images/generations",
   "image_generation_backend": "localai"
 }
