@@ -1,7 +1,7 @@
 Image Generation with [DALL·E](https://platform.openai.com/docs/api-reference/images/create) or [LocalAI](https://localai.io/features/image-generation/) or [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API)
 
 sample `.env`
-```env
+```
 HOMESERVER="https://matrix.xxxxxx.xxxx" # required
 USER_ID="@lullap:xxxxxxxxxxxxx.xxx" # required
 PASSWORD="xxxxxxxxxxxxxxx" # required
@@ -22,8 +22,6 @@ sample `config.json`
   "device_id": "MatrixChatGPTBot",
   "room_id": "!FYCmBSkCRUNvZDBaDQ:matrix.qqs.tw",
   "image_generation_endpoint": "http://localai:8080/v1/images/generations",
-  "image_generation_backend": "localai",
-  "image_generation_size": "512x512",
-  "image_format": "webp"
+  "image_generation_backend": "localai"
 }
 ```
