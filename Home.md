@@ -23,8 +23,10 @@ Glossary<br>
 | temperature | float, 0.8 |
 | system_prompt | str, You are ChatGPT,  a large language model trained by OpenAI. Respond conversationally |
 | lc_admin | list, ["@admin:xxxxx.org", "@admin2:xxxx.org"] |
-| image_generation_endpoint | official DALL-E or self-host image generation endpoint |
-| image_generation_backend | openai or sdwui |
+| image_generation_endpoint | str, official DALL-E or self-host image generation endpoint |
+| image_generation_backend | str, openai or sdwui or localai |
+| image_generation_size | str, 512x512 |
+| image_format | str, jpeg or webp or png, leave blank for jpeg | 
 | timeout | float, 120.0 |
 
 E2E room keys can be exported from element-web
