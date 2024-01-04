@@ -26,7 +26,10 @@ Glossary<br>
 | image_generation_endpoint | str, official DALL-E or self-host image generation endpoint |
 | image_generation_backend | str, openai or sdwui or localai |
 | image_generation_size | str, 512x512 |
-| image_format | str, jpeg or webp or png, leave blank for jpeg | 
+| image_format | str, jpeg or webp or png, leave blank for jpeg |
+| sdwui_steps | int, 20 by default |
+| sdwui_sampler_name | str, `Euler a` by default |
+| sdwui_cfg_scale | float, 7 by default |
 | timeout | float, 120.0 |
 
 E2E room keys can be exported from element-web
