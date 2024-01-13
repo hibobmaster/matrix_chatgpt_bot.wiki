@@ -32,6 +32,8 @@ Glossary<br>
 | sdwui_cfg_scale | float, 7 by default |
 | timeout | float, 120.0 |
 
+Use either `access_token` or `login_id+password` to login
+
 E2E room keys can be exported from element-web
 
 ***
