@@ -31,7 +31,10 @@ change your current using agent (remove {})
 ```
 !agent use {agent_name}
 ```
-
+use that agent
+```
+!lc {prompt}
+```
 ***
 
 ### For admins:
