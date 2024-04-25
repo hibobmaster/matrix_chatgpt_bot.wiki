@@ -15,6 +15,7 @@ services:
       # - ./config.json:/app/config.json
       # use touch to create an empty file db, for persist database only
       - ./sync_db:/app/sync_db
+      - ./context.db:/app/context.db
       # import_keys path
       # - ./element-keys.txt:/app/element-keys.txt
     networks:
