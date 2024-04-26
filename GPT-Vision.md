@@ -46,3 +46,11 @@ DEVICE_ID="xxxxxxxxxxxxxx"
 GPT_VISION_MODEL="llava"
 GPT_VISION_API_ENDPOINT="https://localai.xxxxxxx.xxxxxxx/v1/chat/completions"
 ```
+
+Room Level: quote a image and @bot + {prompt}
+
+![GPT Vision Room Level](https://i.imgur.com/pUaxeps.jpeg)
+
+Thread Level: quote a image with a {prompt}
+
+![GPT Vision Thread Level](https://i.imgur.com/Rw7wy3Y.jpeg)
