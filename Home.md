@@ -9,7 +9,7 @@ Glossary<br>
 | password | account password |
 | access_token | access_token for specific logged in session, can get it from element web | 
 | device_id | your device id(aka session id)(can use a fake one if login via password) |
-| room_id | if not set bot will work on the rooms it is in  |
+| room_id | if a room_id is not set bot will work on the rooms it is in  |
 | import_keys_path | location of the E2E room keys  |
 | import_keys_password |  E2E room keys password |
 | openai_api_key | openai api key |
