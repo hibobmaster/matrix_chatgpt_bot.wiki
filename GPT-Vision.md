@@ -18,11 +18,8 @@ services:
       - ./context.db:/app/context.db
       # import_keys path
       # - ./element-keys.txt:/app/element-keys.txt
-    networks:
-      - matrix_network
 
-networks:
-  matrix_network:
+
 ```
 
 sample `config.json`
