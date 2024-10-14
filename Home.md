@@ -32,9 +32,11 @@ Glossary<br>
 | sdwui_cfg_scale | float, 7 by default |
 | timeout | float, 120.0 |
 
-Use either `access_token` or `login_id+password` to login
+Use either `access_token` or `user_id+password` to login
 
-E2E room keys can be exported from element-web
+E2EE room keys can be exported from element-web.
+
+**To make bot works in E2EE room, you should use `user_id+password` to login and use a fresh `device_id` and then import E2EE room keys exported from element-web.**
 
 ***
 
